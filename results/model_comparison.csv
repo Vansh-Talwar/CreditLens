@@ -1,0 +1,5 @@
+model,best_cv_pr_auc,validation_pr_auc,validation_roc_auc,best_parameters
+knn,0.5020675960452016,0.5159799108718335,0.7440378784077305,"{'classifier__weights': 'distance', 'classifier__p': 1, 'classifier__n_neighbors': 31}"
+decision_tree_regularized,0.5240699051030665,0.5135447600231161,0.7571047821131334,"{'classifier__min_samples_split': 50, 'classifier__min_samples_leaf': 100, 'classifier__max_depth': 10, 'classifier__criterion': 'gini', 'classifier__class_weight': None}"
+decision_tree,0.5166854579830252,0.49962611488046677,0.7554415443838306,"{'classifier__min_samples_split': 20, 'classifier__min_samples_leaf': 20, 'classifier__max_depth': 8, 'classifier__criterion': 'gini', 'classifier__class_weight': 'balanced'}"
+gaussian_nb,0.49230842487748666,0.4763612453777065,0.7236493451565961,{'classifier__var_smoothing': 1e-11}
